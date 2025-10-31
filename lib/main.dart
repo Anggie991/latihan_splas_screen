@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'splash_screen_1.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,7 +17,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
       ),
-      home: splash_screen_1(),
+      home: const SplashScreen1(),
     );
   }
 }
