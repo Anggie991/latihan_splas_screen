@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Splash Screen Demo Home Page'),
+      home: MyApp(title: 'Splash Screen Demo Home Page'),
     );
   }
 }
