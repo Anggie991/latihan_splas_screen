@@ -7,9 +7,20 @@ class SplashScreen1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Center(
-        child: Image.asset('assets/images/motorcycle-4739517_1280.png'),
+      backgroundColor: Colors.white,
+      body: Column(
+        children: [
+        SizedBox(height: 50),
+        Container(
+          width: 250,
+          height: 250,
+          decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          color: Colors.amber),
       ),
-    );
+        ],
+    ),
+    ),
+  
   }
-}
+} 
