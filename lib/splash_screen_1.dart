@@ -9,7 +9,7 @@ class SplashScreen1 extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       body: Column(
-        children: [
+      children: [
         SizedBox(height: 50),
         Container(
           width: 250,
