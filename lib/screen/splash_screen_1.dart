@@ -11,10 +11,10 @@ class SplashScreen1 extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const SizedBox(height: 20),
+            const SizedBox(height: 10),
             Container(
-              width: 240,
-              height: 240,
+              width: 200,
+              height: 200,
               decoration: const BoxDecoration(
                 shape: BoxShape.circle,
                 color: Colors.amber,
@@ -22,6 +22,20 @@ class SplashScreen1 extends StatelessWidget {
                   image: AssetImage('assets/images/Image1.png'),
                 ),
               ),
+            ),
+            SizedBox(height: 10),
+            Text(
+              "Welcome",
+              style: TextStyle(
+                fontSize: 30.0,
+                color: Colors.black,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            Text(
+              "Forgot to bring your wallet \n when you are shopings",
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 12.0, color: Colors.green),
             ),
           ],
         ),
