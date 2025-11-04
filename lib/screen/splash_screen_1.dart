@@ -81,9 +81,7 @@ class SplashScreen1 extends StatelessWidget {
                   onPressed: () {
                     Navigator.push(
                       context,
-                      MaterialPageRoute(
-                        builder: (context) => const SplashScreen2(),
-                      ),
+                      MaterialPageRoute(builder: (context) => SplashScreen2()),
                     );
                   },
                   style: ElevatedButton.styleFrom(
