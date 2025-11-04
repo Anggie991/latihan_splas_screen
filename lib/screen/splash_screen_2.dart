@@ -35,7 +35,7 @@ class SplashScreen2 extends StatelessWidget {
               ),
             ),
             Text(
-              "Forgot to bring your wallet \n when you are shopings",
+              "Don't worry! we got you cover. \n Use Dompet instead of cash",
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 12.0, color: Colors.green),
             ),
