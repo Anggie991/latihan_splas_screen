@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:latihan_splash_screen/screen/splash_screen_3.dart';
 
 class SplashScreen2 extends StatelessWidget {
   const SplashScreen2({super.key});
@@ -20,13 +21,13 @@ class SplashScreen2 extends StatelessWidget {
                 shape: BoxShape.circle,
                 color: Colors.amber,
                 image: DecorationImage(
-                  image: AssetImage('assets/images/Image2.png'),
+                  image: AssetImage('assets/images/Image2.jpg'),
                 ),
               ),
             ),
             SizedBox(height: 10),
             Text(
-              "Welcome",
+              "Welcome 2",
               style: TextStyle(
                 fontSize: 30.0,
                 color: Colors.black,
@@ -77,7 +78,14 @@ class SplashScreen2 extends StatelessWidget {
                 height: 40.0,
                 width: double.infinity,
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const SplashScreen3(),
+                      ),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.green,
                   ),

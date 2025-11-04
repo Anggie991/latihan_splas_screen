@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:latihan_splash_screen/screen/splash_screen_2.dart';
 
 class SplashScreen1 extends StatelessWidget {
   const SplashScreen1({super.key});
@@ -77,7 +78,14 @@ class SplashScreen1 extends StatelessWidget {
                 height: 40.0,
                 width: double.infinity,
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const SplashScreen2(),
+                      ),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.green,
                   ),
