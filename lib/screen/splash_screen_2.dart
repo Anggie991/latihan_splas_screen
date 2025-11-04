@@ -48,7 +48,7 @@ class SplashScreen2 extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.green,
+                    color: Colors.green[100]!,
                   ),
                 ),
                 SizedBox(width: 15),
@@ -57,7 +57,7 @@ class SplashScreen2 extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.green[100]!,
+                    color: Colors.green,
                   ),
                 ),
                 SizedBox(width: 15),
