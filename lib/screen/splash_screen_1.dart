@@ -13,11 +13,14 @@ class SplashScreen1 extends StatelessWidget {
           children: [
             const SizedBox(height: 20),
             Container(
-              width: 200,
-              height: 200,
+              width: 240,
+              height: 240,
               decoration: const BoxDecoration(
                 shape: BoxShape.circle,
                 color: Colors.amber,
+                image: DecorationImage(
+                  image: AssetImage('assets/images/Image1.png'),
+                ),
               ),
             ),
           ],
